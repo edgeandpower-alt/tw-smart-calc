@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edgeandpower-alt.github.io/tw-smart-calc/sitemap.xml
